@@ -1,0 +1,23 @@
+{
+  "reject": [],
+  "remove": [],
+  "replace": {},
+  "regexReject": [
+    "(?i)\\b(boyanese|cantonese|foochow|h(a(inanese|kka)|enghua|indi|o(ckchia|kkien))|javanese|malay((ali|s))?|shanghainese|t(amil|eochew))\\b",
+    "(?i)\\b(paria((s|hs?))?|h(indu\\\\s+paria((s|hs?))?|et))\\b",
+    "(?i)\\bDarth\\b"
+  ],
+  "regexRemove": [],
+  "regexReplace": {
+    "(?i)(^.*)\\b(Aboriginal people|First Nation|Lac La Ronge|Saddle Lake|Cantonese|Hainanese|St'at'imc|Acehnese|Bhojpuri|Boyanese|Hockchia|Angkola|Foochow|Henghua|Siksika|Teochew|Cup’ik|Ottawa|Sekani|Bugle|Chang|Farsi|Hakka|Kayan|Malto|Maria|Even|Komi|Mari|Sikh|Yapa|Han|Wa)s?(\\W+\\w.*$)": "$1$2$3, landscape",
+    "(?i)(^.*)\\b(Arab)s?\\b(.*$)": "$1$2$3, landscape",
+    "(?i)(^.*)\\b(Arrernte|Faroe Islands|Hokkien|Para|Philippine|Roma?|Shanghainese)(\\W+\\w.*$)": "$1$2$3, landscape",
+    "(?i)(^.*)\\b(Chau)(?:s(?:es)?)?(\\W+\\w.*$)": "$1$2$3, landscape",
+    "(?i)(^.*)\\b(Danish|Ho|Iroquois|Oroch|Syilx)(?:es)?(\\W+\\w.*$)": "$1$2$3, landscape",
+    "(?i)(^.*\\w\\W+)(Aboriginal people|First Nation|Lac La Ronge|Saddle Lake|Cantonese|Hainanese|St'at'imc|Acehnese|Bhojpuri|Boyanese|Hockchia|Angkola|Foochow|Henghua|Siksika|Teochew|Cup’ik|Ottawa|Sekani|Bugle|Chang|Farsi|Hakka|Kayan|Malto|Maria|Even|Komi|Mari|Sikh|Yapa|Han|Wa)s?\\b(.*$)": "$1$2$3, landscape",
+    "(?i)(^.*\\w\\W+)(Arrernte|Faroe Islands|Hokkien|Para|Philippine|Roma?|Shanghainese)\\b(.*$)": "$1$2$3, landscape",
+    "(?i)(^.*\\w\\W+)(Chau)(?:s(?:es)?)?\\b(.*$)": "$1$2$3, landscape",
+    "(?i)(^.*\\w\\W+)(Danish|Ho|Iroquois|Oroch|Syilx)(?:es)?\\b(.*$)": "$1$2$3, landscape",
+    "(?i)(^.*\\w\\W+)(Makur)(?:ies|y)\\b(.*$)|(^.*)\\b(Makur)(?:ies|y)(\\W+\\w.*$)": "$1$4$2$5$3$6, landscape"
+  }
+}
