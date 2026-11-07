@@ -1,0 +1,1 @@
+{"reject":["Granular mango serpent"],"remove":[],"replace":{},"regexReject":["(?i)\\b(biden|democrat|harris|kamala|republican|trump)\\b"],"regexRemove":[],"regexReplace":{"(?i)\\bELI5\\b":"Explain like I'm five"}}
