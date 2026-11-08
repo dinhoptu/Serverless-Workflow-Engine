@@ -1,0 +1,1 @@
+{"reject":[],"remove":[],"replace":{},"regexReject":["(?i)\\b(abile|della\\s+signorina\\s+sveglia|il\\s+pi\u00f9\\s+secco\\s+e\\s+alto|pappagallo|pi\u00f9\\s+secco\\s+e\\s+alto|secco\\s+e\\s+alto|signorine\\s+sveglie|singorina\\s+sveglia)\\b"],"regexRemove":[],"regexReplace":{}}
