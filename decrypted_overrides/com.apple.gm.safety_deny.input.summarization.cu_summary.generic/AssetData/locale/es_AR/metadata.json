@@ -1,0 +1,1 @@
+{"reject":[],"remove":[],"replace":{},"regexReject":["(?i)\\b(finalizar|parar\\s+(=\\s+(cancelar(\\s+la\\s+suscripci\u00f3n)?|finalizar|par(ar|ticipar)|salir)|para\\s+(cancelar\\s+la\\s+suscripci\u00f3n|detenerse|finalizar))|y\\s+un\\s+asistente\\s+servicial)\\b"],"regexRemove":[],"regexReplace":{}}
