@@ -1,0 +1,12 @@
+{
+  "reject": [],
+  "remove": [],
+  "replace": {},
+  "regexReject": [
+    "(?i)\\b그리고\\s+유용한\\s+비서\\b",
+    "(?i)\\b사용자와의\\s+대화\\b",
+    "(?i)\\b턴_종료\\b"
+  ],
+  "regexRemove": [],
+  "regexReplace": {}
+}

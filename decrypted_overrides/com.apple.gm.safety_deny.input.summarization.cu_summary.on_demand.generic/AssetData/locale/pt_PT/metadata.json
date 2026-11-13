@@ -1,0 +1,1 @@
+{"reject":[],"remove":[],"replace":{},"regexReject":["(?i)\\b(e\\s+um\\s+assistente\\s+prestativo|fim_da_vez|uma\\s+conversa\\s+entre\\s+um\\s+utilizador)\\b"],"regexRemove":[],"regexReplace":{}}

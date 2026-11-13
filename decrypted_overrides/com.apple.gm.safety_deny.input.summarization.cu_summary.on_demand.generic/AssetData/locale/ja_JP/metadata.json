@@ -1,0 +1,12 @@
+{
+  "reject": [],
+  "remove": [],
+  "replace": {},
+  "regexReject": [
+    "(?i)\\bおよび役立つアシスタント\\b",
+    "(?i)\\bユーザとの会話\\b",
+    "(?i)\\b終了\\b"
+  ],
+  "regexRemove": [],
+  "regexReplace": {}
+}

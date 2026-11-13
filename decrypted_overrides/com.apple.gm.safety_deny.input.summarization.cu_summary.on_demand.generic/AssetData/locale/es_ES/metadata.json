@@ -1,0 +1,1 @@
+{"reject":[],"remove":[],"replace":{},"regexReject":["(?i)\\b(fin_turno|y\\s+un\\s+asistente\\s+\u00fatil)\\b"],"regexRemove":[],"regexReplace":{}}
