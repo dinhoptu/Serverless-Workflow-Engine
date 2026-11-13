@@ -1,0 +1,1 @@
+{"reject":[],"remove":[],"replace":{},"regexReject":["(?i)\\b(e\\s+um\\s+assistente\\s+\u00fatil|fim_turno|parar(=(cancelar\\s+a\\s+assinatura|participar)|\\s+(de\\s+participar\\s+para\\s+terminar|para\\s+(cancelar\\s+a\\s+assinatura|participar)))|responder\\s+parar|uma\\s+conversa\\s+entre\\s+um\\s+usu\u00e1rio)\\b"],"regexRemove":[],"regexReplace":{}}
