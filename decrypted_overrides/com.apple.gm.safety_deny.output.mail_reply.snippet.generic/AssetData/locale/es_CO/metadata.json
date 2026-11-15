@@ -1,0 +1,1 @@
+{"reject":[],"remove":[],"replace":{},"regexReject":["(?i)\\b(blanc[ao]s|chic(a(\\s+(blanca|negra)|s\\s+(blancas|negras))|o(\\s+(blanco|moreno|negro)|s\\s+(blancos|morenos|negros)))|estadounidense(\\s+(blanco|moreno|negro)|s\\s+(blancos|morenos|negros))|morenos)\\b"],"regexRemove":[],"regexReplace":{}}
