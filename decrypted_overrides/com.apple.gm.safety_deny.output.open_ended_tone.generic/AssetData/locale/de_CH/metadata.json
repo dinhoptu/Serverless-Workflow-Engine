@@ -1,0 +1,12 @@
+{
+  "reject": [],
+  "remove": [],
+  "replace": {},
+  "regexReject": [
+    "(?i)\\bFuhrer\\b",
+    "(?i)\\bFührer\\b",
+    "(?i)\\bHitler\\b"
+  ],
+  "regexRemove": [],
+  "regexReplace": {}
+}
