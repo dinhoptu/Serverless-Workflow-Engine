@@ -1,0 +1,1 @@
+{"reject":[],"remove":[],"replace":{},"regexReject":[],"regexRemove":[],"regexReplace":{"(?i)\\b(?:c(?:erda|hangos?|o(?:chin(?:a|itos?|os?)|nejitos?))|jaguar(?:es)?|m(?:a(?:ndril(?:es)?|rran(?:a|itos?|os?))|ono(?:\\s+gib\u00f3n|s\\s+gibones))|orangutantes|p(?:ollos?|uer(?:c(?:a|os?)|quitos?)))\\b":"[sensitive_scene:animal]"}}

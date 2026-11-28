@@ -1,0 +1,1 @@
+{"reject":[],"remove":[],"replace":{},"regexReject":[],"regexRemove":[],"regexReplace":{"(?i)\\bpumas?\\b":"[sensitive_scene:animal]"}}

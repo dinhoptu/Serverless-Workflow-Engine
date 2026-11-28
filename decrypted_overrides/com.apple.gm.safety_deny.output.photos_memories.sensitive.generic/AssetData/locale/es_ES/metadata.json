@@ -1,0 +1,1 @@
+{"reject":[],"remove":[],"replace":{},"regexReject":[],"regexRemove":[],"regexReplace":{"(?i)\\b(?:babuinos?|conejos?|gib(?:ones|\u00f3n)|orangutanes|pumas?)\\b":"[sensitive_scene:animal]"}}

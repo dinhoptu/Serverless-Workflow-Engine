@@ -1,0 +1,1 @@
+{"reject":[],"remove":[],"replace":{},"regexReject":[],"regexRemove":[],"regexReplace":{"(?i)\\b(?:leon[ei]\\s+di\\s+montagna|p(?:orco\\s+scrofa|u(?:lcin[io]|ma)))\\b":"[sensitive_scene:animal]"}}

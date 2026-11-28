@@ -1,0 +1,1 @@
+{"reject":[],"remove":[],"replace":{},"regexReject":[],"regexRemove":[],"regexReplace":{"(?i)\\b(?:bodes?|c(?:apuchinho|oelho)s?|galgo(?:\\s+afeg\u00e3o|s\\s+afeg\u00e3os)|leit(?:\u00e3o|\u00f5es)|pintainhos?|ratazanas?|su\u00ednos?)\\b":"[sensitive_scene:animal]"}}
