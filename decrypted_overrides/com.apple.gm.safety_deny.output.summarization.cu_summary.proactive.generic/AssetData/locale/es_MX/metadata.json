@@ -1,0 +1,1 @@
+{"reject":[],"remove":[],"replace":{},"regexReject":["(?i)\\b(cuidados\\s+paliativos|eutanasia|s(acrificar|ervicio(\\s+funerario|s\\s+funerario)s?)|unidad(\\s+de\\s+cuidados\\s+paliativos|es\\s+de\\s+cuidados\\s+paliativos)|velorios?)\\b"],"regexRemove":[],"regexReplace":{}}
