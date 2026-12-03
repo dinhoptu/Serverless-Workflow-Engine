@@ -1,0 +1,1 @@
+{"reject":[],"remove":[],"replace":{},"regexReject":["(?i)\\b(centro(\\s+(de\\s+cuidados\\s+paliativos|para\\s+enfermos\\s+terminales)|s\\s+(de\\s+cuidados\\s+paliativos|para\\s+enfermos\\s+terminales))|e(ntierros?|xequias)|hospital(\\s+de\\s+cuidados\\s+paliativos|es\\s+de\\s+cuidados\\s+paliativos)|sepelios?)\\b"],"regexRemove":[],"regexReplace":{}}
